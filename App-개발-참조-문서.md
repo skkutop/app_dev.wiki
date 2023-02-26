@@ -1,4 +1,4 @@
-# 개인 Repo fork 하는 방버
+# 개인 Repo fork 하는 방법
 
 일단 github에서는 자기 자신의 repo를 fork하는 기능을 제공하지 않음(fork 메뉴가 disable 되어 있음)
 
